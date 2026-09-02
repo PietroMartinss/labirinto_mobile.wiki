@@ -1,13 +1,5 @@
 
 ---
-
-# Protótipo
-
-**Nome da página na Wiki:** `Protótipo`
-
-
-# Protótipo
-
 O aplicativo foi planejado com uma interface simples, organizada em três telas principais:
 
 1. Tela Inicial
