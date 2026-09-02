@@ -1,5 +1,3 @@
-# Dados do filme
-
 ## Identificação
 
 **Título:** Labirinto - A Magia do Tempo  
